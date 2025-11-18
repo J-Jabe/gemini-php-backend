@@ -1,0 +1,8 @@
+{
+  "name": "gemini-php-backend",
+  "description": "PHP server",
+  "scripts": {
+    "start": "php -S 0.0.0.0:10000"
+  },
+  "require": {}
+}

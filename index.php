@@ -1,0 +1,1 @@
+<?php echo "Gemini PHP Server running"; ?>
