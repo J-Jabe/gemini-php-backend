@@ -1,8 +1,8 @@
 {
   "name": "gemini-php-backend",
-  "description": "PHP server",
+  "description": "PHP server for Gemini API on Render",
+  "require": {},
   "scripts": {
     "start": "php -S 0.0.0.0:10000"
-  },
-  "require": {}
+  }
 }
